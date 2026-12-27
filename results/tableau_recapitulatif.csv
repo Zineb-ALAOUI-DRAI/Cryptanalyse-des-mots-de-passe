@@ -1,0 +1,5 @@
+Algorithme,Taux recup. faible (%),Taux recup. moyen (%),Taux recup. fort (%),Taux recup. passphrase (%),Taux recup. variante (%),Essais/s (dictionnaire),Essais/s (brute force)
+sha256_nosalt,100.0,0.0,0.0,0.0,0.0,2594441.6,2167436.0
+sha256_salted,100.0,0.0,0.0,0.0,0.0,2545669.4,
+bcrypt,100.0,0.0,0.0,0.0,0.0,69.7,69.3
+argon2,100.0,0.0,0.0,0.0,0.0,138.3,137.0

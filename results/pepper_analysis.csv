@@ -1,0 +1,4 @@
+scenario,poivre_connu,comptes_faibles,casses,commentaire
+A. Sel seul (attaquant recalcule par sel),sans objet,20,20,Les mots de passe faibles tombent : le sel ne cache pas le candidat.
+"B. Sel + poivre, POIVRE INCONNU (fuite base seule)",non,20,0,"0 casse : sans la cle secrete, les candidats ne correspondent jamais."
+"C. Sel + poivre, POIVRE CONNU (fuite cle incluse)",oui,20,20,"Protection annulee : le poivre est une defense en profondeur, pas un substitut."

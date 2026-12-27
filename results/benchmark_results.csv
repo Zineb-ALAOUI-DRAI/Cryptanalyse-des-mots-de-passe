@@ -1,0 +1,11 @@
+algorithm,famille,avg_creation_ms,avg_verification_ms,hashes_per_second
+MD5,rapide,0.0006,0.0004,1597500.8
+SHA-1,rapide,0.0004,0.0004,2584572.96
+NTLM,rapide,0.0158,0.015,63161.09
+SHA-256,rapide,0.0004,0.0004,2540435.25
+SHA-256 + Salt,rapide,0.0009,0.0004,1091491.22
+SHA-512,rapide,0.0006,0.0006,1703771.01
+PBKDF2-HMAC-SHA256,kdf,25.5613,25.6299,39.12
+scrypt,kdf,24.711,24.5689,40.47
+bcrypt,kdf,14.3602,14.3577,69.64
+Argon2id,kdf,7.2675,7.217,137.6

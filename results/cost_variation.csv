@@ -1,0 +1,8 @@
+algorithm,parametre,avg_creation_ms,hashes_per_second,temps_1M_candidats_s
+bcrypt,rounds=8,14.4011,69.44,14401.14
+bcrypt,rounds=10,57.3441,17.44,57344.14
+bcrypt,rounds=12,228.9698,4.37,228969.79
+argon2,"t=1, m=8192 Kio",3.7608,265.9,3760.8
+argon2,"t=2, m=8192 Kio",7.2278,138.35,7227.79
+argon2,"t=3, m=16384 Kio",22.4268,44.59,22426.79
+argon2,"t=4, m=65536 Kio",163.5375,6.11,163537.55

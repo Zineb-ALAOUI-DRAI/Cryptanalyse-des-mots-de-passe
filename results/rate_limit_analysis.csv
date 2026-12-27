@@ -1,0 +1,5 @@
+scenario,essais_par_seconde,candidats,temps_total_s,temps_lisible
+Hors ligne (SHA-256),1000000.0,1638,0.0,1.6 ms
+En ligne sans limite (~100/s),100.0,1638,16.38,16.4 s
+Rate-limit 5 essais / 15 min,0.005555555555555556,1638,294840.0,3.4 jours
+Rate-limit 3 essais / h + blocage,0.0008333333333333334,1638,1965600.0,22.7 jours

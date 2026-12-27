@@ -1,0 +1,16 @@
+challenge_id,password,category,hash_type
+chal01,123456,commun,sha256_nosalt
+chal02,password,commun,sha256_nosalt
+chal03,qwerty,commun,sha256_salted
+chal04,iloveyou,commun,sha256_salted
+chal05,dragon,commun,bcrypt
+chal06,4280,pin,sha256_nosalt
+chal07,007007,pin,sha256_nosalt
+chal08,95123,pin,sha256_salted
+chal09,Soleil2026,moyen,sha256_nosalt
+chal10,Cyber123,moyen,sha256_salted
+chal11,Maroc2024,moyen,bcrypt
+chal12,G7!xQ2@mZ9p,fort,sha256_salted
+chal13,v#8KpL!4wR2t,fort,bcrypt
+chal14,N3@kT7$zR9wX,fort,argon2
+chal15,Hd2!rW6%kD8sB,fort,argon2

@@ -1,0 +1,16 @@
+challenge_id,hash_type,cracked,password_found,method,attempts,time_s,attempts_per_sec,correct
+chal01,sha256_nosalt,True,123456,dictionnaire,28,2e-05,1404987.7,True
+chal02,sha256_nosalt,True,password,dictionnaire,1486,0.00054,2752310.6,True
+chal03,sha256_salted,True,qwerty,dictionnaire,1522,0.000579,2627898.5,True
+chal04,sha256_salted,True,iloveyou,dictionnaire,1306,0.000512,2548650.7,True
+chal05,bcrypt,True,dragon,dictionnaire,1216,17.457915,69.7,True
+chal06,sha256_nosalt,True,4280,brute force (chiffres),6919,0.002963,2335249.2,True
+chal07,sha256_nosalt,True,007007,brute force (chiffres),119646,0.052601,2274577.5,True
+chal08,sha256_salted,True,95123,brute force (chiffres),107762,0.050748,2123477.0,True
+chal09,sha256_nosalt,True,Soleil2026,dictionnaire,1017,0.000357,2850592.0,True
+chal10,sha256_salted,True,Cyber123,dictionnaire,239,0.000128,1860573.7,True
+chal11,bcrypt,True,Maroc2024,dictionnaire,673,9.658261,69.7,True
+chal12,sha256_salted,False,,dictionnaire + brute force,1112638,0.534509,2081608.5,False
+chal13,bcrypt,False,,dictionnaire,1638,23.522241,69.6,False
+chal14,argon2,False,,dictionnaire,1638,11.857144,138.1,False
+chal15,argon2,False,,dictionnaire,1638,11.913173,137.5,False

@@ -1,0 +1,203 @@
+{
+  "facts": {
+    "bcrypt_slowdown": 36480,
+    "argon2_slowdown": 18462,
+    "sha_hps": 2540435.25,
+    "recovery_by_profile": {
+      "faible": 100.0,
+      "moyen": 0.0,
+      "fort": 0.0,
+      "passphrase": 0.0,
+      "variante": 0.0
+    },
+    "bruteforce_estimates": {
+      "chiffres-4": {
+        "space_size": 10000,
+        "est_full_crack_s": 0.0046,
+        "est_readable": "4.6 ms"
+      },
+      "chiffres-5": {
+        "space_size": 100000,
+        "est_full_crack_s": 0.0447,
+        "est_readable": "44.7 ms"
+      },
+      "chiffres-6": {
+        "space_size": 1000000,
+        "est_full_crack_s": 0.449,
+        "est_readable": "449.0 ms"
+      },
+      "chiffres-7": {
+        "space_size": 10000000,
+        "est_full_crack_s": 4.6618,
+        "est_readable": "4.7 s"
+      },
+      "chiffres-8": {
+        "space_size": 100000000,
+        "est_full_crack_s": 46.0736,
+        "est_readable": "46.1 s"
+      },
+      "chiffres-9": {
+        "space_size": 1000000000,
+        "est_full_crack_s": 467.1476,
+        "est_readable": "7.8 min"
+      },
+      "chiffres-10": {
+        "space_size": 10000000000,
+        "est_full_crack_s": 4728.9704,
+        "est_readable": "1.3 h"
+      },
+      "alphanum-7": {
+        "space_size": 3521614606208,
+        "est_full_crack_s": 1595688.2555,
+        "est_readable": "18.5 jours"
+      },
+      "alphanum-9": {
+        "space_size": 13537086546263552,
+        "est_full_crack_s": 6291430723.5298,
+        "est_readable": "199.4 ans"
+      },
+      "alphanum-10": {
+        "space_size": 839299365868340224,
+        "est_full_crack_s": 394980111104.8612,
+        "est_readable": "125 siecles"
+      },
+      "alphanum+symboles-7": {
+        "space_size": 14645194571776,
+        "est_full_crack_s": 6650053.7271,
+        "est_readable": "77.0 jours"
+      },
+      "alphanum+symboles-9": {
+        "space_size": 84590643846578176,
+        "est_full_crack_s": 39346989684.1244,
+        "est_readable": "12 siecles"
+      },
+      "alphanum+symboles-10": {
+        "space_size": 6428888932339941376,
+        "est_full_crack_s": 3030223426168.831,
+        "est_readable": "960 siecles"
+      }
+    },
+    "salt_cracked_nosalt": 20,
+    "salt_hashes_salted": 134894,
+    "salt_multiplier": 90,
+    "challenge_cracked": 11,
+    "challenge_total": 15,
+    "legacy_hps": {
+      "MD5": 1597500.8,
+      "SHA-1": 2584572.96,
+      "NTLM": 63161.09,
+      "SHA-512": 1703771.01
+    },
+    "cost_variation": [
+      {
+        "algorithme": "bcrypt",
+        "parametre": "rounds=8",
+        "ms": 14.4011,
+        "temps_1M_s": 14401.14
+      },
+      {
+        "algorithme": "bcrypt",
+        "parametre": "rounds=10",
+        "ms": 57.3441,
+        "temps_1M_s": 57344.14
+      },
+      {
+        "algorithme": "bcrypt",
+        "parametre": "rounds=12",
+        "ms": 228.9698,
+        "temps_1M_s": 228969.79
+      },
+      {
+        "algorithme": "argon2",
+        "parametre": "t=1, m=8192 Kio",
+        "ms": 3.7608,
+        "temps_1M_s": 3760.8
+      },
+      {
+        "algorithme": "argon2",
+        "parametre": "t=2, m=8192 Kio",
+        "ms": 7.2278,
+        "temps_1M_s": 7227.79
+      },
+      {
+        "algorithme": "argon2",
+        "parametre": "t=3, m=16384 Kio",
+        "ms": 22.4268,
+        "temps_1M_s": 22426.79
+      },
+      {
+        "algorithme": "argon2",
+        "parametre": "t=4, m=65536 Kio",
+        "ms": 163.5375,
+        "temps_1M_s": 163537.55
+      }
+    ],
+    "dict_variante_rate": 0.0,
+    "rules_variante_rate": 53.3,
+    "hybrid_moyen_rate": 40.0,
+    "combo_passphrase_rate": 100.0,
+    "pepper_cracked_unknown": 0,
+    "pepper_total": 20,
+    "offline_readable": "1.6 ms",
+    "rate_limited_readable": "3.4 jours",
+    "zxcvbn_mean_by_profile": {
+      "faible": 0.3,
+      "moyen": 1.9,
+      "fort": 4.0,
+      "passphrase": 4.0,
+      "variante": 1.3
+    }
+  },
+  "recommendations": [
+    {
+      "titre": "Ne jamais stocker un mot de passe avec une fonction rapide",
+      "detail": "SHA-256 permet ~2,540,435 empreintes/seconde, soit un cout de cassage derisoire. bcrypt est ~36480x plus lent et Argon2id ~18462x plus lent par essai. Utiliser Argon2id (ou bcrypt/scrypt a defaut) comme fonction de derivation dediee, jamais SHA-256/MD5 seuls.",
+      "fondement": "benchmark_results.csv"
+    },
+    {
+      "titre": "Saler chaque mot de passe avec un sel unique et aleatoire",
+      "detail": "Le sel n'empeche pas de tester un candidat, mais il annule les tables precalculees et multiplie le cout d'attaque par le nombre de sels distincts (x90 dans ce labo). Un sel unique par utilisateur empeche aussi de voir que deux comptes partagent le meme mot de passe.",
+      "fondement": "salt_analysis.csv"
+    },
+    {
+      "titre": "Interdire les mots de passe courants (listes de blocage)",
+      "detail": "Les mots de passe faibles sont recuperes a 100.0% par simple dictionnaire, contre 0.0% pour les mots de passe forts. Comparer tout nouveau mot de passe a une liste de blocage (top mots de passe fuites) avant de l'accepter.",
+      "fondement": "dictionary_results.csv"
+    },
+    {
+      "titre": "Exiger de la longueur et de l'entropie, pas seulement de la complexite",
+      "detail": "Chaque caractere supplementaire multiplie l'espace de recherche par la taille de l'alphabet. En SHA-256, casser un code purement numerique passe d'environ 4.6 ms (4 chiffres) a 449.0 ms (6 chiffres) puis 46.1 s (8 chiffres). Imposer >= 12 caracteres melanges, ou mieux, des phrases de passe.",
+      "fondement": "bruteforce_results.csv"
+    },
+    {
+      "titre": "Se mefier des substitutions previsibles (leet) et des annees",
+      "detail": "Les variantes de type p@ssw0rd resistent au dictionnaire brut (0% casses) mais tombent des qu'on ajoute des regles type Hashcat (capitalisation, leet, annees 1990-2026) : 53% casses. De meme, l'attaque hybride mot+2 chiffres retrouve 40% des mots de passe moyens. Remplacer o par 0 ou ajouter 2024 n'ajoute PAS d'entropie reelle.",
+      "fondement": "attacks_results.csv"
+    },
+    {
+      "titre": "Regler le parametre de cout (et le reviser avec le materiel)",
+      "detail": "Augmenter le cout ralentit l'attaquant de facon reglable : bcrypt passe de 14 ms (rounds=8) a 229 ms (rounds=12) par empreinte, soit un cout d'attaque multiplie d'autant. Choisir le cout le plus eleve supportable (~250 ms par connexion est un bon ordre de grandeur), et le reviser dans le temps.",
+      "fondement": "cost_variation.csv"
+    },
+    {
+      "titre": "Bannir les empreintes rapides heritees (MD5, SHA-1, NTLM)",
+      "detail": "MD5, SHA-1, NTLM et SHA-512 sont des fonctions generalistes extremement rapides (SHA-1 mesure a ~2,584,573 empreintes/s dans ce labo), sans cout de derivation ni sel integre. Elles n'ont rien a faire dans le stockage des mots de passe : elles servent ici de repoussoirs pour chiffrer l'ecart avec les KDF.",
+      "fondement": "benchmark_results.csv"
+    },
+    {
+      "titre": "Ajouter des defenses hors-hachage (rate-limiting, MFA, poivre)",
+      "detail": "Le hachage protege la base volee, pas le service en ligne. Un rate-limiting (5 essais / 15 min) transforme un dictionnaire parcouru en 1.6 ms hors ligne en 3.4 jours en ligne. Ajouter un poivre (pepper) secret stocke separement : dans ce labo, une fuite de la base SANS le poivre ne casse plus aucun mot de passe faible (0/20). Completer par MFA et detection des fuites.",
+      "fondement": "rate_limit_analysis.csv, pepper_analysis.csv"
+    },
+    {
+      "titre": "Mesurer la force a l'inscription avec un estimateur (zxcvbn)",
+      "detail": "Le score zxcvbn (0-4) separe nettement les profils : faible 0.3, moyen 1.9, variante leet 1.3, fort 4.0, passphrase 4.0. Les phrases de passe obtiennent le meilleur score grace a leur longueur, MAIS une phrase batie sur une petite liste connue reste vulnerable : l'attaque par combinaison de 4 mots en casse 100% dans ce labo. Une phrase n'est solide que si ses mots sont tires AU HASARD dans une GRANDE liste (Diceware). Refuser tout mot de passe en dessous d'un score 3 et afficher le temps de cassage estime a l'utilisateur.",
+      "fondement": "zxcvbn_scores.csv"
+    },
+    {
+      "titre": "Lecon du challenge final",
+      "detail": "Sur le jeu inedit, 11/15 empreintes ont ete cassees : exclusivement des mots de passe communs, des codes PIN et quelques mots+chiffres, y compris sous bcrypt (ex. dragon, Maroc2024) : une fonction lente retarde mais ne sauve pas un mot de passe devinable. Seuls les mots de passe forts (aleatoires, >=11 caracteres) ont resiste, quel que soit l'algorithme. La robustesse vient de la COMBINAISON mot de passe fort + fonction lente + sel.",
+      "fondement": "challenge_results.csv"
+    }
+  ]
+}

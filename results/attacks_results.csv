@@ -1,0 +1,21 @@
+attack,profile,comptes,casses,taux_percent,n_candidats,temps_s
+Dictionnaire,faible,20,20,100.0,1638,0.0008
+Dictionnaire,moyen,20,0,0.0,1638,0.0008
+Dictionnaire,fort,20,0,0.0,1638,0.0008
+Dictionnaire,passphrase,15,0,0.0,1638,0.0008
+Dictionnaire,variante,15,0,0.0,1638,0.0008
+Regles (type Hashcat),faible,20,20,100.0,11685,0.0048
+Regles (type Hashcat),moyen,20,0,0.0,11685,0.0048
+Regles (type Hashcat),fort,20,0,0.0,11685,0.0048
+Regles (type Hashcat),passphrase,15,0,0.0,11685,0.0048
+Regles (type Hashcat),variante,15,8,53.3,11685,0.0048
+Hybride (mot + 2 chiffres),faible,20,1,5.0,12300,0.0046
+Hybride (mot + 2 chiffres),moyen,20,8,40.0,12300,0.0046
+Hybride (mot + 2 chiffres),fort,20,0,0.0,12300,0.0046
+Hybride (mot + 2 chiffres),passphrase,15,0,0.0,12300,0.0046
+Hybride (mot + 2 chiffres),variante,15,0,0.0,12300,0.0046
+Combinaison (4 mots),faible,20,0,0.0,1214400,0.7822
+Combinaison (4 mots),moyen,20,0,0.0,1214400,0.7823
+Combinaison (4 mots),fort,20,0,0.0,1214400,0.7823
+Combinaison (4 mots),passphrase,15,15,100.0,1214400,0.7823
+Combinaison (4 mots),variante,15,0,0.0,1214400,0.7823

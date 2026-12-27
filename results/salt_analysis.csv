@@ -1,0 +1,5 @@
+scenario,cible,comptes_testes,comptes_casses,hachages_calcules,recherches_table,temps_s,commentaire
+"1. Construction table arc-en-ciel (precalculee, sans sel)",SHA-256 sans sel,0,0,1638,0,0.000611,"1638 empreintes precalculees, payees UNE fois."
+2. SANS sel via table (reutilisation),SHA-256 sans sel,90,20,0,90,1.2e-05,0 hachage additionnel : la meme table sert pour tous les comptes.
+3. AVEC sel via la MEME table,SHA-256 avec sel,90,0,0,90,7e-06,0 correspondance : la table precalculee est INUTILE sur du sale.
+4. AVEC sel (recalcul par sel),SHA-256 avec sel,90,20,134894,0,0.052296,Travail refait pour chacun des 90 sels distincts : aucune reutilisation.
