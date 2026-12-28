@@ -1,11 +1,11 @@
-# Sujet 5 — Cryptanalyse des mots de passe
+# Cryptanalyse des mots de passe
 
 Comparaison expérimentale des stratégies de **cassage** (dictionnaire, règles de
 mutation type Hashcat, attaque hybride, brute force) et des **protections** (sel,
 poivre, rate-limiting, PBKDF2, scrypt, bcrypt, Argon2id), face à un panel complet de
-mécanismes de hachage — des fonctions rapides héritées (MD5, SHA-1, NTLM, SHA-256,
+mécanismes de hachage  des fonctions rapides héritées (MD5, SHA-1, NTLM, SHA-256,
 SHA-512) aux fonctions de dérivation modernes. Base unique de **90 comptes**
-synthétiques répartis en 5 profils. Tout est reproductible et consultable dans un
+répartis en 5 profils. Tout est reproductible et consultable dans un
 tableau de bord Streamlit.
 
 > **Cadre** : données **synthétiques** de laboratoire uniquement. Aucune attaque
